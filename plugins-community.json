@@ -295,5 +295,16 @@
       "type": "github",
       "src": "Vikvoch/soundboardio-fyzicka-bolest"
     }
+  },
+  {
+    "name": "Cikán v práci",
+    "description": "Cikán v práci",
+    "author": "Vikvoch",
+    "lang": "cs",
+    "color": "#8b0000",
+    "board": {
+      "type": "github",
+      "src": "Vikvoch/soundboardio-cikan-v-praci"
+    }
   }
 ]
