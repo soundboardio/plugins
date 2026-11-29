@@ -59,7 +59,7 @@
     "description": "",
     "author": "Berlitz",
     "lang": "en",
-    "color": "#ff0000",
+    "color": "#00ffff",
     "board": {
       "type": "github",
       "src": "Ber1itz/soundboardio-tanoshii"
